@@ -1,0 +1,14 @@
+{
+  "codigo": "Fun-Prog-101",
+  "nombre": "Fundamentos de Programación",
+  "creditos": 4,
+  "departamento": { "id": 5, "nombre": "Lic. en Informática" },
+  "docente": { "nombre": "Juan Giraldo", "titulo": "Ingeniero", "correo": "DrJuancarlos@uni.edu" },
+  "modulos": [
+    { "titulo": "Introducción", "temas": ["Sintaxis", "Variables", "JSON"] }
+  ],
+  "horarios": [
+    { "dia": "Lunes", "horaInicio": "10:00 AM", "horaFin": "12:00 PM", "aula": "B14-306" }
+  ],
+  "cupo": { "maximo": 40, "inscritos": 36, "disponible": 4 }
+}

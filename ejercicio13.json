@@ -1,0 +1,16 @@
+{
+  "sucursal": { "id": 1, "nombre": "Centro", "ubicacion": { "ciudad": "Cali", "direccion": "Calle 5 # 10" } },
+  "categorias": ["Electrónica", "Hogar"],
+  "productos": [
+    {
+      "codigo": "TV-23",
+      "nombre": "Smart TV",
+      "categoria": "Electrónica",
+      "proveedor": { "nombre": "Maricio Mendez", "contacto": "ElectrodomesticosMauricio@Gmail.com" },
+      "precios": { "sinImpuesto": 400.0, "conImpuesto": 476.0 },
+      "movimientos": [
+        { "fecha": "2024-07-01", "tipo": "entrada", "cantidad": 50 }
+      ]
+    }
+  ]
+}

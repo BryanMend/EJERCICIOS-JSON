@@ -1,0 +1,7 @@
+{
+  "usuario": { "id": 1024, "nombreUsuario": "Maria_fernadez" },
+  "notificaciones": { "email": true, "push": true, "sms": false },
+  "apariencia": { "tema": "oscuro", "tamanoFuente": 14, "idioma": "es" },
+  "permisos": ["camara", "ubicacion"],
+  "ultimaActualizacion": "2025-10-12"
+}

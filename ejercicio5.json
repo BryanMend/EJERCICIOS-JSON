@@ -1,0 +1,8 @@
+{
+  "ciudad": "Montería",
+  "fecha": "2026-03-13",
+  "temperaturaMaxima": 34.5,
+  "temperaturaMinima": 26.0,
+  "humedad": 80,
+  "condiciones": ["soleado", "humedad alta"]
+}

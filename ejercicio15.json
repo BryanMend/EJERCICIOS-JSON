@@ -1,0 +1,29 @@
+{
+  "estado": "success",
+  "codigoHttp": 200,
+  "mensaje": "Usuarios recuperados correctamente",
+  "paginacion": {
+    "paginaActual": 1,
+    "totalPaginas": 5,
+    "elementosPorPagina": 3,
+    "totalRegistros": 15
+  },
+  "datos": [
+    {
+      "id": 1,
+      "nombre": "Valeria",
+      "correo": "valeria@hotmail.com",
+      "rol": "admin",
+      "fechaRegistro": "2023-12-10",
+      "preferencias": { "idioma": "es", "notificaciones": true }
+    },
+    {
+      "id": 2,
+      "nombre": "Daniel",
+      "correo": "daniel@gmail.com",
+      "rol": "user",
+      "fechaRegistro": "2023-12-10",
+      "preferencias": { "idioma": "en", "notificaciones": false }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "usuario": "bryan vergara",
+  "tareas": [
+    { "id": 1, "descripcion": "Estudiar JSON :v", "completada": true },
+    { "id": 2, "descripcion": "hacer el proyecto", "completada": false },
+    { "id": 3, "descripcion": "Comprar comida para mis mascotas", "completada": false }
+  ]
+}

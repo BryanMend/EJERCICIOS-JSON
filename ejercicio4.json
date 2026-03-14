@@ -1,0 +1,7 @@
+{
+  "nombre": "María López",
+  "telefono": "+573001234567",
+  "telefonoAdicional": null,
+  "esFavorito": true,
+  "correos": ["maria@gmail.com", "m.lopez@hotmail.com"]
+}

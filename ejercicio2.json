@@ -1,0 +1,8 @@
+{
+  "codigo": "PROD-026",
+  "nombre": "Teclado",
+  "descripcion": null,
+  "precio": 30000,
+  "enStock": true,
+  "cantidad": 15
+}

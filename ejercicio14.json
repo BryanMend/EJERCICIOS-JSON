@@ -1,0 +1,12 @@
+{
+  "evento": { "nombre": "Amistoso", "deporte": "Fútbol", "fecha": "2019-05-23", "estadio": { "nombre": "Jaraguay", "ciudad": "Monteria", "capacidad": 12000 } },
+  "equipoLocal": { "nombre": "Jaguares", "escudo": "Jaguares_url_escudo", "jugadores": [{ "nombre": "Pérez", "numero": 10, "posicion": "Delantero" }] },
+  "equipoVisitante": { "nombre": "Junior", "escudo": "Junior_url_escudo", "jugadores": [{ "nombre": "Gómez", "numero": 1, "posicion": "Portero" }] },
+  "resultado": { "golesLocal": 2, "golesVisitante": 1, "penales": false },
+  "anotaciones": [
+    { "equipo": "Local", "jugador": "Pérez", "minuto": 25, "tipo": "Gol" },
+    { "equipo": "Visitante", "jugador": "Gómez", "minuto": 60, "tipo": "Penal" },
+    { "equipo": "Local", "jugador": "Pérez", "minuto": 75, "tipo": "Gol" } 
+  ],
+  "finalizado": true
+}

@@ -1,0 +1,13 @@
+{
+  "nombre": "Sistema-Login",
+  "descripcion": "Módulo de autenticación",
+  "esPublico": true,
+  "propietario": { "id": 99, "username": "Mark" },
+  "lenguajes": [
+    { "nombre": "JavaScript", "porcentaje": 70 },
+    { "nombre": "HTML", "porcentaje": 30 }
+  ],
+  "commits": [
+    { "hash": "a1b2c3d", "mensaje": "Initial commit", "autor": "Mark" }
+  ]
+}

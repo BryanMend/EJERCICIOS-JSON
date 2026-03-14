@@ -1,0 +1,11 @@
+{
+  "id": 7788,
+  "fechaPublicacion": "2018-02-14",
+  "autor": { "id": 1, "username": "Romeo_45", "avatar": "http://img.url/avatar.jpg" },
+  "contenido": "¡Increíble viaje!, con mi amada",
+  "imagenes": ["http://img.url/foto1.jpg"],
+  "reacciones": { "likes": 150, "loves": 45, "hahas": 2, "tristes": 0 },
+  "comentarios": [
+    { "id": 10, "autor": { "username": "ErnestoJosé130" }, "texto": "Que bonita pareja", "fecha": "2018-02-15" }
+  ]
+}

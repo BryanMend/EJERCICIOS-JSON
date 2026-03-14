@@ -1,0 +1,9 @@
+{
+  "paciente": { "nombre": "Luis González", "fechaNacimiento": "1990-05-20", "tipoSangre": "O+" },
+  "contactoEmergencia": { "nombre": "Ana González", "relacion": "Madre", "telefono": "555-0101" },
+  "alergias": [],
+  "medicamentos": [
+    { "nombre": "Paracetamol", "dosis": "500mg", "frecuenciaDiaria": 3 }
+  ],
+  "activo": true
+}

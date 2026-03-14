@@ -1,0 +1,10 @@
+{
+  "numeroPedido": 4502,
+  "fechaHora": "2026-03-13T12:30:00",
+  "cliente": { "nombre": "Daniel", "mesa": 5 },
+  "items": [
+    { "plato": "Pizza", "cantidad": 1, "precioUnitario": 12.5, "nota": "Sin cebolla" },
+    { "plato": "Soda", "cantidad": 2, "precioUnitario": 2.0, "nota": null }
+  ],
+  "pagado": false
+}

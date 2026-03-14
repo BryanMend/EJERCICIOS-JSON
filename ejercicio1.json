@@ -1,0 +1,8 @@
+{
+  "id": 101,
+  "nombre": "David",
+  "apellido": "Vergara",
+  "edad": 19,
+  "activo": true,
+  "promedio": 7.6
+}
